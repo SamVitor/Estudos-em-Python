@@ -1,11 +1,13 @@
-Estudos em Python
-Repositório para registro de conceitos, exercícios e projetos desenvolvidos durante meus estudos de linguagem Python.
+# Estudos em Python
 
-Conteúdo
-Conceitos fundamentais da linguagem 
-Exercícios
+Repositório para registro de conceitos, exercícios e projetos desenvolvidos durante meus estudos de linguagem Python
+
+## Conteúdo
+
+- Conceitos fundamentais da linguagem 
+- Exercícios 
 
 
+## Objetivo
 
-Objetivo
-Consolidar meu aprendizado em Python por meio da prática e acompanhar minha evolução na linguagem.
+Consolidar meu aprendizado em python por meio da prática e acompanhar minha evolução na linguagem.
